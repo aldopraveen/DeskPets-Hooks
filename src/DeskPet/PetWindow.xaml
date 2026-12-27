@@ -1,0 +1,27 @@
+<Window x:Class="DeskPet.PetWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Desk Pet" WindowStyle="None" AllowsTransparency="True" Background="Transparent" ResizeMode="NoResize"
+        Topmost="True" ShowInTaskbar="False" ShowActivated="False" WindowStartupLocation="Manual"
+        UseLayoutRounding="True" SnapsToDevicePixels="True" FontFamily="Segoe UI Variable Text, Segoe UI" FontSize="13">
+  <Canvas x:Name="Stage">
+    <Grid x:Name="Pet" RenderTransformOrigin="0.5,1" Cursor="Hand" AutomationProperties.Name="Desk pet">
+      <Grid.RenderTransform>
+        <TransformGroup>
+          <ScaleTransform x:Name="PetScale" />
+          <TranslateTransform x:Name="PetJump" />
+        </TransformGroup>
+      </Grid.RenderTransform>
+      <Image x:Name="Sprite" Stretch="Fill" />
+      <Border x:Name="Badge" Visibility="Collapsed" HorizontalAlignment="Right" VerticalAlignment="Bottom" MinWidth="20" Height="20"
+              CornerRadius="10" Background="#2B3358" BorderBrush="#FFFFFF" BorderThickness="1.5" Padding="4,0">
+        <TextBlock x:Name="BadgeText" Foreground="White" FontSize="11" FontWeight="SemiBold"
+                   HorizontalAlignment="Center" VerticalAlignment="Center" />
+      </Border>
+    </Grid>
+    <Border x:Name="Bubble" Visibility="Collapsed" Background="#FFFDF8" BorderBrush="#1F2440" BorderThickness="2" CornerRadius="10"
+            Padding="12,7" MaxWidth="240" IsHitTestVisible="False">
+      <TextBlock x:Name="BubbleText" Foreground="#1F2440" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxHeight="56"
+                 TextAlignment="Center" />
+    </Border>
+  </Canvas>
+</Window>

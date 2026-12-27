@@ -1,0 +1,29 @@
+{
+  "name": "Grey Wizard",
+  "frameWidth": 48,
+  "frameHeight": 40,
+  "pixelated": true,
+  "states": {
+    "idle": {
+      "file": "idle.png",
+      "fps": 8
+    },
+    "working": {
+      "file": "working.png",
+      "fps": 10
+    },
+    "finished": {
+      "file": "finished.png",
+      "fps": 8
+    },
+    "needs-input": {
+      "file": "needs-input.png",
+      "fps": 7
+    },
+    "failed": {
+      "file": "failed.png",
+      "fps": 9,
+      "loopFrom": 7
+    }
+  }
+}

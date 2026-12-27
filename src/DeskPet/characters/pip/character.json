@@ -1,0 +1,28 @@
+{
+  "name": "Pip the robot",
+  "frameWidth": 40,
+  "frameHeight": 40,
+  "pixelated": true,
+  "states": {
+    "idle": {
+      "file": "idle.png",
+      "fps": 4
+    },
+    "working": {
+      "file": "working.png",
+      "fps": 8
+    },
+    "finished": {
+      "file": "finished.png",
+      "fps": 10
+    },
+    "needs-input": {
+      "file": "needs-input.png",
+      "fps": 8
+    },
+    "failed": {
+      "file": "failed.png",
+      "fps": 4
+    }
+  }
+}
